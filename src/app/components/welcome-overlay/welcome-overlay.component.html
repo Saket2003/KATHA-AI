@@ -1,0 +1,65 @@
+<div *ngIf="showOverlay" class="welcome-overlay">
+  <!-- Background Logo -->
+  <div class="background-logo"></div>
+  
+  <div class="welcome-container">
+
+    <!-- Main Content -->
+    <div class="content-section">
+      <h1 class="welcome-title">Welcome to KATHA AI</h1>
+      
+      <div class="tagline-container">
+        <p class="main-tagline">Are you ready to dive into the mythological world?</p>
+        <p class="sub-tagline">Where ancient wisdom meets modern technology</p>
+      </div>
+
+      <div class="vision-section">
+        <h2 class="vision-title">Our Vision</h2>
+        <div class="vision-points">
+          <div class="vision-point">
+            <div class="point-icon">📚</div>
+            <p>Preserve and digitize ancient mythological texts from cultures worldwide</p>
+          </div>
+          <div class="vision-point">
+            <div class="point-icon">🌍</div>
+            <p>Enable global access to diverse mythological traditions and stories</p>
+          </div>
+          <div class="vision-point">
+            <div class="point-icon">🤝</div>
+            <p>Foster cultural understanding and cross-cultural dialogue</p>
+          </div>
+          <div class="vision-point">
+            <div class="point-icon">💡</div>
+            <p>Bridge the gap between ancient wisdom and modern learning</p>
+          </div>
+          <div class="vision-point">
+            <div class="point-icon">🔮</div>
+            <p>Create an immersive AI-powered journey through mythological realms</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="action-buttons">
+        <button class="begin-btn" (click)="beginJourney()">
+          <span>Let's Begin</span>
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="skip-btn" (click)="skipWelcome()">
+          Skip Introduction
+        </button>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="decorative-elements">
+      <div class="floating-icon icon-1">⚡</div>
+      <div class="floating-icon icon-2">🌟</div>
+      <div class="floating-icon icon-3">✨</div>
+      <div class="floating-icon icon-4">🔮</div>
+      <div class="floating-icon icon-5">📖</div>
+    </div>
+  </div>
+</div>
